@@ -1,0 +1,565 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Resume | Portfolio</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Font: Prompt -->
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <style>
+        * {
+            font-family: 'Prompt', sans-serif;
+        }
+
+        body {
+            background: #f1f7fc;
+            color: #34495e;
+        }
+
+        /* Sidebar Navbar */
+        .sidebar {
+            width: 280px;
+            height: 100vh;
+            position: fixed;
+            left: 0;
+            top: 0;
+            background: linear-gradient(180deg, #167ac6, #07549b);
+            color: white;
+            padding: 35px 25px;
+            z-index: 1000;
+        }
+
+        .profile-img {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            border: 5px solid rgba(255,255,255,0.7);
+            object-fit: cover;
+            margin-bottom: 15px;
+        }
+
+        .sidebar .nav-link {
+            color: #dceeff;
+            padding: 12px 15px;
+            margin: 5px 0;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .sidebar .nav-link:hover,
+        .sidebar .nav-link.active {
+            background: rgba(255,255,255,0.2);
+            color: white;
+        }
+
+        .sidebar .nav-link i {
+            margin-right: 10px;
+        }
+
+        /* Main Content */
+        .main-content {
+            margin-left: 280px;
+            padding: 40px;
+        }
+
+        .section-card {
+            background: white;
+            border-radius: 18px;
+            padding: 35px;
+            margin-bottom: 25px;
+            box-shadow: 0 5px 25px rgba(40, 100, 150, 0.07);
+        }
+
+        .section-title {
+            color: #167ac6;
+            font-weight: 600;
+            margin-bottom: 25px;
+            padding-bottom: 12px;
+            border-bottom: 2px solid #e4f1fc;
+        }
+
+        .hero {
+            background: linear-gradient(120deg, #167ac6, #54a9e8);
+            border-radius: 20px;
+            padding: 55px 40px;
+            color: white;
+            margin-bottom: 25px;
+        }
+
+        .hero h1 {
+            font-size: 36px;
+            font-weight: 700;
+        }
+
+        .hero .btn {
+            border-radius: 30px;
+            padding: 10px 25px;
+        }
+
+        .info-item {
+            margin-bottom: 15px;
+            font-size: 14px;
+            overflow-wrap: anywhere;
+        }
+
+        .info-item i {
+            margin-right: 8px;
+        }
+
+        .timeline {
+            border-left: 3px solid #b7ddfa;
+            padding-left: 25px;
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 25px;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -34px;
+            top: 5px;
+            width: 15px;
+            height: 15px;
+            background: #1684d1;
+            border-radius: 50%;
+        }
+
+        .skill-badge {
+            display: inline-block;
+            background: #e5f3ff;
+            color: #167ac6;
+            padding: 9px 18px;
+            border-radius: 30px;
+            margin: 5px;
+            font-size: 14px;
+        }
+
+        .progress {
+            height: 9px;
+            border-radius: 20px;
+            background: #e6f1fa;
+        }
+
+        .progress-bar {
+            background: linear-gradient(90deg, #1684d1, #65b8f3);
+        }
+
+        footer {
+            color: #8ca3b7;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Responsive */
+        @media (max-width: 991px) {
+            .sidebar {
+                width: 100%;
+                height: auto;
+                position: relative;
+                padding: 15px;
+            }
+
+            .sidebar-profile {
+                display: none;
+            }
+
+            .sidebar .navbar-nav {
+                flex-direction: row !important;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .sidebar .nav-link {
+                padding: 8px 12px;
+                font-size: 13px;
+            }
+
+            .main-content {
+                margin-left: 0;
+                padding: 20px;
+            }
+
+            .hero {
+                padding: 35px 25px;
+            }
+
+            .hero h1 {
+                font-size: 27px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- LEFT NAVBAR -->
+<nav class="sidebar">
+
+    <div class="sidebar-profile text-center mb-4">
+        <img src="phat.jpg" class="profile-img" alt="Profile">
+
+        <h4 class="fw-bold">พัชรีพร อุทธาเรียน</h4>
+        <p class="small text-white-50">Web Developer</p>
+        <hr class="border-light">
+        
+        <div class="text-start mt-4">
+            <div class="info-item">
+                <i class="bi bi-envelope-fill"></i>
+                phatouttharian@email.com
+            </div>
+
+            <div class="info-item">
+                <i class="bi bi-telephone-fill"></i>
+                084-338-3609
+            </div>
+
+            <div class="info-item">
+                <i class="bi bi-geo-alt-fill"></i>
+                Bangkok, Thailand
+            </div>
+
+            <div class="info-item">
+                <i class="bi bi-calendar-fill"></i>
+                30 MaY 2005
+            </div>
+        </div>
+    </div>
+
+    <ul class="navbar-nav flex-column">
+        <li class="nav-item">
+            <a class="nav-link active" href="#home">
+                <i class="bi bi-house-door"></i> Home
+            </a>
+        </li>
+
+        <li class="nav-item">
+            <a class="nav-link" href="#about">
+                <i class="bi bi-person"></i> About Me
+            </a>
+        </li>
+
+        <li class="nav-item">
+            <a class="nav-link" href="#education">
+                <i class="bi bi-mortarboard"></i> Education
+            </a>
+        </li>
+
+        <li class="nav-item">
+            <a class="nav-link" href="#experience">
+                <i class="bi bi-briefcase"></i> Experience
+            </a>
+        </li>
+
+        <li class="nav-item">
+            <a class="nav-link" href="#skills">
+                <i class="bi bi-code-slash"></i> Skills
+            </a>
+        </li>
+
+        <li class="nav-item">
+            <a class="nav-link" href="#contact">
+                <i class="bi bi-chat-dots"></i> Contact
+            </a>
+        </li>
+    </ul>
+
+    <div class="sidebar-profile text-center mt-5">
+        <a href="#" class="text-white fs-5 me-3">
+            <i class="bi bi-facebook"></i>
+        </a>
+        <a href="#" class="text-white fs-5 me-3">
+            <i class="bi bi-linkedin"></i>
+        </a>
+        <a href="#" class="text-white fs-5">
+            <i class="bi bi-github"></i>
+        </a>
+    </div>
+
+</nav>
+
+
+<!-- MAIN CONTENT -->
+<main class="main-content">
+
+    <!-- HOME -->
+    <section id="home" class="hero">
+        <p class="mb-2">HELLO, WELCOME TO MY RESUME</p>
+
+        <h1>สวัสดีค่ะ ดิฉัน นางสาวพัชรีพร อุทธาเรียน</h1>
+
+        <h4 class="fw-normal mb-3">
+            Web Developer | Programmer
+        </h4>
+
+        <p class="mb-4">
+            มีความสนใจด้านการพัฒนาเว็บไซต์และเทคโนโลยี
+            พร้อมเรียนรู้สิ่งใหม่ ๆ และพัฒนาทักษะอยู่เสมอ
+        </p>
+
+        <a href="#contact" class="btn btn-light text-primary fw-semibold">
+            Contact Me <i class="bi bi-arrow-right"></i>
+        </a>
+    </section>
+
+
+    <!-- ABOUT -->
+    <section id="about" class="section-card">
+        <h3 class="section-title">
+            <i class="bi bi-person-circle"></i> About Me
+        </h3>
+
+        <p>
+            ดิฉันเป็นผู้ที่มีความสนใจในด้านเทคโนโลยีสารสนเทศ
+            การออกแบบและพัฒนาเว็บไซต์ มีความรับผิดชอบ
+            สามารถทำงานร่วมกับผู้อื่นได้ดี และพร้อมเรียนรู้
+            เพื่อพัฒนาความสามารถในการทำงานอย่างต่อเนื่อง
+        </p>
+
+        <div class="row mt-4">
+            <div class="col-md-6 mb-3">
+                <strong>ชื่อ-นามสกุล:</strong> พัชรีพร อุทธาเรียน
+            </div>
+
+            <div class="col-md-6 mb-3">
+                <strong>อายุ:</strong> 21 ปี
+            </div>
+
+            <div class="col-md-6 mb-3">
+                <strong>สัญชาติ:</strong> ไทย
+            </div>
+
+            <div class="col-md-6 mb-3">
+                <strong>สถานะ:</strong> พร้อมเริ่มงาน
+            </div>
+        </div>
+    </section>
+
+
+    <!-- EDUCATION -->
+    <section id="education" class="section-card">
+        <h3 class="section-title">
+            <i class="bi bi-mortarboard"></i> Education
+        </h3>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+                <h5 class="fw-semibold">ปริญญาตรี</h5>
+                <p class="text-primary mb-1">
+                    มหาวิทยาลัยเทคโนโลยีราชมงคนอีสาน
+                </p>
+                <p class="text-muted small">
+                    2026
+                </p>
+                <p>
+                    คณะบริหารธุรกิจ
+                    สาขาระบบสารสนเทศและนวัตกรรมธุรกิจดิจิทัล
+                </p>
+            </div>
+
+            <div class="timeline-item">
+                <h5 class="fw-semibold">ประกาศนียบัตรวิชาชีพชั้นสูงชั้นปีที่1-2</h5>
+                <p class="text-primary mb-1">
+                    วิทยาลัยเทคโนโลยีชัยบาดาล
+                </p>
+                <p class="text-muted small">
+                    2024 - 2025
+                </p>
+            </div>
+
+            <div class="timeline-item">
+                <h5 class="fw-semibold">ประกาศนียบัตรวิชาชีพชั้นปีที่1-3</h5>
+                <p class="text-primary mb-1">
+                    วิทยาลัยเทคโนโลยีชัยบาดาล
+                </p>
+                <p class="text-muted small">
+                    2021 - 2023
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section-card">
+        <h3 class="section-title">
+            <i class="bi bi-briefcase"></i> Work Experience
+        </h3>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+                <h5 class="fw-semibold">Junior Web Developer</h5>
+                <p class="text-primary mb-1">
+                    ABC Technology Co., Ltd.
+                </p>
+                <p class="text-muted small">
+                    2024 - Present
+                </p>
+                <ul>
+                    <li>พัฒนาเว็บไซต์ด้วย HTML, CSS และ Bootstrap</li>
+                    <li>ออกแบบ Responsive Website</li>
+                    <li>พัฒนาและปรับปรุง User Interface</li>
+                    <li>ดูแลและแก้ไขปัญหาการทำงานของเว็บไซต์</li>
+                </ul>
+            </div>
+
+            <div class="timeline-item">
+                <h5 class="fw-semibold">Internship</h5>
+                <p class="text-primary mb-1">
+                    XYZ Company
+                </p>
+                <p class="text-muted small">
+                    2023
+                </p>
+                <p>
+                    ฝึกประสบการณ์ด้านการพัฒนาเว็บไซต์
+                    และการทำงานร่วมกับทีม Developer
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- SKILLS -->
+    <section id="skills" class="section-card">
+        <h3 class="section-title">
+            <i class="bi bi-code-slash"></i> Skills
+        </h3>
+
+        <h6>Technical Skills</h6>
+
+        <div class="mb-3">
+            <div class="d-flex justify-content-between">
+                <span>HTML / CSS</span>
+                <span>90%</span>
+            </div>
+            <div class="progress">
+                <div class="progress-bar" style="width:90%"></div>
+            </div>
+        </div>
+
+        <div class="mb-3">
+            <div class="d-flex justify-content-between">
+                <span>Bootstrap 5</span>
+                <span>85%</span>
+            </div>
+            <div class="progress">
+                <div class="progress-bar" style="width:85%"></div>
+            </div>
+        </div>
+
+        <div class="mb-3">
+            <div class="d-flex justify-content-between">
+                <span>JavaScript</span>
+                <span>75%</span>
+            </div>
+            <div class="progress">
+                <div class="progress-bar" style="width:75%"></div>
+            </div>
+        </div>
+
+        <div class="mb-3">
+            <div class="d-flex justify-content-between">
+                <span>PHP / MySQL</span>
+                <span>70%</span>
+            </div>
+            <div class="progress">
+                <div class="progress-bar" style="width:70%"></div>
+            </div>
+        </div>
+
+        <hr class="my-4">
+
+        <h6>Other Skills</h6>
+
+        <div class="mt-3">
+            <span class="skill-badge">Teamwork</span>
+            <span class="skill-badge">Communication</span>
+            <span class="skill-badge">Problem Solving</span>
+            <span class="skill-badge">Creativity</span>
+            <span class="skill-badge">Time Management</span>
+        </div>
+    </section>
+
+
+    <!-- CONTACT -->
+    <section id="contact" class="section-card">
+        <h3 class="section-title">
+            <i class="bi bi-envelope"></i> Contact Me
+        </h3>
+
+        <div class="row">
+            <div class="col-md-6 mb-3">
+                <i class="bi bi-envelope-fill text-primary"></i>
+                <strong> Email</strong>
+                <p>phatouttharian@email.com</p>
+            </div>
+
+            <div class="col-md-6 mb-3">
+                <i class="bi bi-telephone-fill text-primary"></i>
+                <strong> Phone</strong>
+                <p>084-338-3609</p>
+            </div>
+
+            <div class="col-md-6 mb-3">
+                <i class="bi bi-geo-alt-fill text-primary"></i>
+                <strong> Address</strong>
+                <p>Bangkok, Thailand</p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        Copyright © 2026 YOUR NAME | All Rights Reserved
+    </footer>
+
+</main>
+
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Active Navbar -->
+<script>
+    const sections = document.querySelectorAll("main section");
+    const navLinks = document.querySelectorAll(".sidebar .nav-link");
+
+    window.addEventListener("scroll", () => {
+        let current = "";
+
+        sections.forEach(section => {
+            const sectionTop = section.offsetTop;
+
+            if (window.scrollY >= sectionTop - 150) {
+                current = section.getAttribute("id");
+            }
+        });
+
+        navLinks.forEach(link => {
+            link.classList.remove("active");
+
+            if (link.getAttribute("href") === "#" + current) {
+                link.classList.add("active");
+            }
+        });
+    });
+</script>
+
+</body>
+</html>
